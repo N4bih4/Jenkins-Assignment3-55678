@@ -4,7 +4,7 @@ def REPO_URL = 'https://github.com/N4bih4/Jenkins-Assignment3-55678.git'
 def DEPLOY_DIR = '/var/jenkins_home/website'   // only this subpath of the Jenkins volume is mounted (read-only) into Nginx
 def REQUIRED_MARKER = 'data-site="assignment3"'
 
-properties([disableConcurrentBuilds()])  // serialize deployments (Task D)
+// Concurrent builds are disabled in the job settings. A properties() step here would remove the job's triggers.
 
 node {
     stage('Checkout GitHub') {
