@@ -1,0 +1,46 @@
+Started by an SCM change
+[Pipeline] Start of Pipeline
+[Pipeline] node
+Running on Jenkins in /var/jenkins_home/workspace/Assignment3-Website-Deployment
+[Pipeline] {
+[Pipeline] stage
+[Pipeline] { (Checkout GitHub)
+[Pipeline] deleteDir
+[Pipeline] checkout
+The recommended git tool is: NONE
+No credentials specified
+Cloning the remote Git repository
+Cloning repository https://github.com/N4bih4/Jenkins-Assignment3-55678.git
+ > git init /var/jenkins_home/workspace/Assignment3-Website-Deployment # timeout=10
+Fetching upstream changes from https://github.com/N4bih4/Jenkins-Assignment3-55678.git
+ > git --version # timeout=10
+ > git --version # 'git version 2.47.3'
+ > git fetch --tags --force --progress -- https://github.com/N4bih4/Jenkins-Assignment3-55678.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git config remote.origin.url https://github.com/N4bih4/Jenkins-Assignment3-55678.git # timeout=10
+ > git config --add remote.origin.fetch +refs/heads/*:refs/remotes/origin/* # timeout=10
+Avoid second fetch
+ > git rev-parse refs/remotes/origin/main^{commit} # timeout=10
+Checking out Revision 219ba8d8dd6b8a77f9054359bafea91da76dd598 (refs/remotes/origin/main)
+ > git config core.sparsecheckout # timeout=10
+ > git checkout -f 219ba8d8dd6b8a77f9054359bafea91da76dd598 # timeout=10
+Commit message: "Task E1: deliberately empty index.html to test the verification gate"
+ > git rev-list --no-walk 20cbbf3620b92c0a1581b3761543a0da56e380ca # timeout=10
+[Pipeline] sh
++ git rev-parse HEAD
+219ba8d8dd6b8a77f9054359bafea91da76dd598
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Verify Website)
+[Pipeline] sh
++ test -s index.html
++ echo FAIL: index.html missing or empty
+FAIL: index.html missing or empty
++ exit 1
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] }
+[Pipeline] // node
+[Pipeline] End of Pipeline
+ERROR: script returned exit code 1
+Finished: FAILURE

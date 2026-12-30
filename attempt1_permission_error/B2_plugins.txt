@@ -1,0 +1,10 @@
+Jenkins 2.580.3
+plugin                  version                           active  enabled
+git                     5.11.1                            True    True
+git-client              6.7.3                             True    True
+pipeline-stage-view     2.41                              True    True
+scm-api                 732.v830c71a_cfed3                True    True
+workflow-aggregator     608.v67378e9d3db_1                True    True
+workflow-cps            4410.vb_cd9345ec5d5               True    True
+workflow-job            1624.ve973eb_34e031               True    True
+workflow-scm-step       487.v41313a_96b_65d               True    True

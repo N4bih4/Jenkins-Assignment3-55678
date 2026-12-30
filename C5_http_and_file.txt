@@ -1,0 +1,23 @@
+$ curl -sI http://localhost:9090
+HTTP/1.1 200 OK
+Server: nginx/1.31.11
+Date: Wed, 30 Dec 2026 19:01:50 GMT
+Content-Type: text/html
+Content-Length: 1573
+Last-Modified: Wed, 30 Dec 2026 19:01:49 GMT
+Connection: keep-alive
+ETag: "6b35551d-625"
+Accept-Ranges: bytes
+
+$ docker exec assignment3-nginx sha256sum /usr/share/nginx/html/index.html
+9412845c590fa40c9c1eaa3c2d16baab2429ca1a7b70c64ae2542202c932c9ca  /usr/share/nginx/html/index.html
+
+$ sha256sum /tmp/lab/site_repo/index.html
+9412845c590fa40c9c1eaa3c2d16baab2429ca1a7b70c64ae2542202c932c9ca  /tmp/lab/site_repo/index.html
+
+$ docker exec assignment3-nginx ls -la /usr/share/nginx/html
+total 12
+drwxr-xr-x    2 1000     1000          4096 Dec 30 19:01 .
+drwxr-xr-x    3 root     root          4096 Dec  9 21:14 ..
+-rw-r--r--    1 1000     1000          1573 Dec 30 19:01 index.html
+

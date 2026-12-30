@@ -1,0 +1,55 @@
+<?xml version='1.1' encoding='UTF-8'?>
+<flow-definition plugin="workflow-job@1624.ve973eb_34e031">
+  <actions/>
+  <keepDependencies>false</keepDependencies>
+  <properties>
+    <org.jenkinsci.plugins.workflow.job.properties.DisableConcurrentBuildsJobProperty>
+      <abortPrevious>false</abortPrevious>
+    </org.jenkinsci.plugins.workflow.job.properties.DisableConcurrentBuildsJobProperty>
+  </properties>
+  <definition class="org.jenkinsci.plugins.workflow.cps.CpsFlowDefinition" plugin="workflow-cps@4410.vb_cd9345ec5d5">
+    <script>// Scripted pipeline for Assignment3-Website-Deployment
+// No credentials are stored here: the repository is public.
+def REPO_URL = &apos;https://github.com/N4bih4/Jenkins-Assignment3-55678.git&apos;
+def DEPLOY_DIR = &apos;/var/jenkins_home/website&apos;   // only this subpath of the Jenkins volume is mounted (read-only) into Nginx
+def REQUIRED_MARKER = &apos;data-site=&quot;assignment3&quot;&apos;
+
+properties([disableConcurrentBuilds()])  // serialize deployments (Task D)
+
+node {
+    stage(&apos;Checkout GitHub&apos;) {
+        deleteDir()   // built-in step: cleans this job&apos;s workspace only; the deploy directory is separate
+        checkout scmGit(branches: [[name: &apos;*/main&apos;]],
+                        userRemoteConfigs: [[url: REPO_URL]])
+        sh &apos;git rev-parse HEAD&apos;   // logs the checked-out commit SHA
+    }
+
+    stage(&apos;Verify Website&apos;) {
+        sh &quot;&quot;&quot;
+            test -s index.html || { echo &apos;FAIL: index.html missing or empty&apos;; exit 1; }
+            grep -q &apos;${REQUIRED_MARKER}&apos; index.html || { echo &apos;FAIL: required marker not found&apos;; exit 1; }
+            echo &apos;Verification passed&apos;
+        &quot;&quot;&quot;
+    }
+
+    stage(&apos;Deploy Website&apos;) {
+        sh &quot;&quot;&quot;
+            mkdir -p &apos;${DEPLOY_DIR}&apos;
+            if cmp -s index.html &apos;${DEPLOY_DIR}/index.html&apos;; then
+                echo &apos;Content unchanged, deployment skipped&apos;
+            else
+                TMP=&apos;${DEPLOY_DIR}/.index.tmp.\$\$&apos;
+                cp index.html &quot;\$TMP&quot;
+                chmod 644 &quot;\$TMP&quot;
+                mv -f &quot;\$TMP&quot; &apos;${DEPLOY_DIR}/index.html&apos;
+                echo &apos;Deployed index.html to ${DEPLOY_DIR}&apos;
+            fi
+        &quot;&quot;&quot;
+    }
+}
+</script>
+    <sandbox>true</sandbox>
+  </definition>
+  <triggers/>
+  <disabled>false</disabled>
+</flow-definition>

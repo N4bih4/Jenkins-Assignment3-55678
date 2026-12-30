@@ -1,0 +1,7 @@
+$ docker ps -a --filter name=assignment3-nginx --format "table {{.Names}}\t{{.Status}}\t{{.Ports}}"
+NAMES               STATUS                              PORTS
+assignment3-nginx   Exited (0) Less than a second ago
+
+$ curl -sS -I http://localhost:9090
+curl: (7) Failed to connect to localhost port 9090 after 0 ms: Couldn't connect to server
+

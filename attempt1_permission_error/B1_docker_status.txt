@@ -1,0 +1,11 @@
+$ docker version --format "Client {{.Client.Version}} / Server {{.Server.Version}} ({{.Server.Os}}/{{.Server.Arch}})"
+Client 29.9.2-2 / Server 29.9.2-2 (linux/amd64)
+
+$ docker info --format "{{.OSType}} containers on {{.OperatingSystem}}"
+linux containers on Ubuntu 24.04.5 LTS (containerized)
+
+$ docker ps --format "table {{.Names}}\t{{.Image}}\t{{.Status}}\t{{.Ports}}"
+NAMES               IMAGE          STATUS          PORTS
+assignment3-nginx   nginx:alpine   Up 3 seconds    127.0.0.1:9090->80/tcp
+jenkins             lab-jenkins    Up 28 seconds   127.0.0.1:8080->8080/tcp, 50000/tcp
+

@@ -1,0 +1,11 @@
+$ curl -sI http://localhost:9090
+HTTP/1.1 200 OK
+Server: nginx/1.31.11
+Date: Wed, 30 Dec 2026 19:23:09 GMT
+Content-Type: text/html
+Content-Length: 1573
+Last-Modified: Wed, 30 Dec 2026 19:19:08 GMT
+Connection: keep-alive
+ETag: "6b35592c-625"
+Accept-Ranges: bytes
+

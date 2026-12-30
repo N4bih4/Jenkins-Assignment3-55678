@@ -1,0 +1,54 @@
+Started by timer
+[Pipeline] Start of Pipeline
+[Pipeline] node
+Running on Jenkins in /var/jenkins_home/workspace/Assignment3-Website-Deployment
+[Pipeline] {
+[Pipeline] stage
+[Pipeline] { (Checkout GitHub)
+[Pipeline] deleteDir
+[Pipeline] checkout
+The recommended git tool is: NONE
+No credentials specified
+Cloning the remote Git repository
+Cloning repository https://github.com/N4bih4/Jenkins-Assignment3-55678.git
+ > git init /var/jenkins_home/workspace/Assignment3-Website-Deployment # timeout=10
+Fetching upstream changes from https://github.com/N4bih4/Jenkins-Assignment3-55678.git
+ > git --version # timeout=10
+ > git --version # 'git version 2.47.3'
+ > git fetch --tags --force --progress -- https://github.com/N4bih4/Jenkins-Assignment3-55678.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git config remote.origin.url https://github.com/N4bih4/Jenkins-Assignment3-55678.git # timeout=10
+ > git config --add remote.origin.fetch +refs/heads/*:refs/remotes/origin/* # timeout=10
+Avoid second fetch
+ > git rev-parse refs/remotes/origin/main^{commit} # timeout=10
+Checking out Revision b8392860041d2944ee3314cf52436bbcc96b2dd1 (refs/remotes/origin/main)
+ > git config core.sparsecheckout # timeout=10
+ > git checkout -f b8392860041d2944ee3314cf52436bbcc96b2dd1 # timeout=10
+Commit message: "Fix pipeline removing its own build triggers"
+ > git rev-list --no-walk 3d07bba84d8a66463421fa9f11a69f507d8a7ce0 # timeout=10
+[Pipeline] sh
++ git rev-parse HEAD
+b8392860041d2944ee3314cf52436bbcc96b2dd1
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Verify Website)
+[Pipeline] sh
++ test -s index.html
++ grep -q data-site="assignment3" index.html
++ echo Verification passed
+Verification passed
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Deploy Website)
+[Pipeline] sh
++ mkdir -p /var/jenkins_home/website
++ cmp -s index.html /var/jenkins_home/website/index.html
++ echo Content unchanged, deployment skipped
+Content unchanged, deployment skipped
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] }
+[Pipeline] // node
+[Pipeline] End of Pipeline
+Finished: SUCCESS

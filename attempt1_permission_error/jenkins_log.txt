@@ -1,0 +1,28 @@
+Running from: /usr/share/jenkins/jenkins.war
+webroot: /var/jenkins_home/war
+2026-12-30 18:43:03.716+0000 [id=1]	INFO	winstone.Logger#logInternal: Beginning extraction from war file
+2026-12-30 18:43:04.446+0000 [id=1]	WARNING	o.e.j.ee9.nested.ContextHandler#setContextPath: Empty contextPath
+2026-12-30 18:43:04.527+0000 [id=1]	INFO	org.eclipse.jetty.server.Server#doStart: jetty-12.1.14; built: 2026-10-02T05:48:05.032Z; git: 15cecbd757a2f6b0fdc6a8944f4c6d0020b17da0; jvm 21.0.13.1+2-LTS
+2026-12-30 18:43:05.368+0000 [id=1]	INFO	o.e.j.e.w.StandardDescriptorProcessor#visitServlet: NO JSP Support for /, did not find org.eclipse.jetty.ee9.jsp.JettyJspServlet
+2026-12-30 18:43:05.417+0000 [id=1]	INFO	o.e.j.s.DefaultSessionIdManager#doStart: Session workerName=node0
+2026-12-30 18:43:06.020+0000 [id=1]	INFO	hudson.WebAppMain#contextInitialized: Jenkins home directory: /var/jenkins_home found at: EnvVars.masterEnvVars.get("JENKINS_HOME")
+2026-12-30 18:43:06.173+0000 [id=1]	INFO	o.e.j.s.handler.ContextHandler#doStart: Started oeje9n.ContextHandler$CoreContextHandler@12d1f1d4{Jenkins v2.580.3,/,b=file:///var/jenkins_home/war/,a=AVAILABLE,h=oeje9n.ContextHandler$CoreContextHandler$CoreToNestedHandler@75fa1be3{STARTED}}
+2026-12-30 18:43:06.190+0000 [id=1]	INFO	o.e.j.server.AbstractConnector#doStart: Started oejs.ServerConnector@76889e60{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+2026-12-30 18:43:06.192+0000 [id=1]	INFO	org.eclipse.jetty.server.Server#doStart: Started oejs.Server@6c15e8c7{STARTING}[12.1.14,sto=0] @1667ms
+2026-12-30 18:43:06.196+0000 [id=31]	INFO	winstone.Logger#logInternal: Winstone Servlet Engine running: controlPort=disabled
+2026-12-30 18:43:06.616+0000 [id=30]	INFO	jenkins.model.Jenkins#<init>: Starting version 2.580.3
+2026-12-30 18:43:06.844+0000 [id=39]	INFO	jenkins.InitReactorRunner$1#onAttained: Started initialization
+2026-12-30 18:43:08.371+0000 [id=37]	INFO	jenkins.InitReactorRunner$1#onAttained: Listed all plugins
+2026-12-30 18:43:11.651+0000 [id=38]	INFO	jenkins.InitReactorRunner$1#onAttained: Prepared all plugins
+2026-12-30 18:43:11.702+0000 [id=38]	INFO	jenkins.InitReactorRunner$1#onAttained: Started all plugins
+2026-12-30 18:43:11.714+0000 [id=37]	INFO	jenkins.InitReactorRunner$1#onAttained: Augmented all extensions
+2026-12-30 18:43:15.121+0000 [id=39]	INFO	jenkins.InitReactorRunner$1#onAttained: System config loaded
+2026-12-30 18:43:15.122+0000 [id=39]	INFO	jenkins.InitReactorRunner$1#onAttained: System config adapted
+2026-12-30 18:43:15.124+0000 [id=39]	INFO	jenkins.InitReactorRunner$1#onAttained: Loaded all jobs
+2026-12-30 18:43:15.142+0000 [id=39]	INFO	jenkins.InitReactorRunner$1#onAttained: Configuration for all jobs updated
+2026-12-30 18:43:15.149+0000 [id=40]	INFO	j.util.groovy.GroovyHookScript#execute: Executing /var/jenkins_home/init.groovy.d/lab.groovy
+2026-12-30 18:43:15.213+0000 [id=54]	INFO	hudson.util.Retrier#start: Attempt #1 to do the action check updates server
+2026-12-30 18:43:16.081+0000 [id=40]	INFO	jenkins.InitReactorRunner$1#onAttained: Completed initialization
+2026-12-30 18:43:16.180+0000 [id=30]	INFO	hudson.lifecycle.Lifecycle#onReady: Jenkins is fully up and running
+2026-12-30 18:43:23.676+0000 [id=54]	INFO	h.m.DownloadService$Downloadable#load: Obtained the updated data file for hudson.tasks.Maven.MavenInstaller
+2026-12-30 18:43:23.677+0000 [id=54]	INFO	hudson.util.Retrier#start: Performed the action check updates server successfully at the attempt #1

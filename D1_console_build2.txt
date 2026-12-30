@@ -1,0 +1,59 @@
+Started by timer
+[Pipeline] Start of Pipeline
+[Pipeline] properties
+[Pipeline] node
+Running on Jenkins in /var/jenkins_home/workspace/Assignment3-Website-Deployment
+[Pipeline] {
+[Pipeline] stage
+[Pipeline] { (Checkout GitHub)
+[Pipeline] deleteDir
+[Pipeline] checkout
+The recommended git tool is: NONE
+No credentials specified
+Cloning the remote Git repository
+Cloning repository https://github.com/N4bih4/Jenkins-Assignment3-55678.git
+ > git init /var/jenkins_home/workspace/Assignment3-Website-Deployment # timeout=10
+Fetching upstream changes from https://github.com/N4bih4/Jenkins-Assignment3-55678.git
+ > git --version # timeout=10
+ > git --version # 'git version 2.47.3'
+ > git fetch --tags --force --progress -- https://github.com/N4bih4/Jenkins-Assignment3-55678.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git config remote.origin.url https://github.com/N4bih4/Jenkins-Assignment3-55678.git # timeout=10
+ > git config --add remote.origin.fetch +refs/heads/*:refs/remotes/origin/* # timeout=10
+Avoid second fetch
+ > git rev-parse refs/remotes/origin/main^{commit} # timeout=10
+Checking out Revision 3d07bba84d8a66463421fa9f11a69f507d8a7ce0 (refs/remotes/origin/main)
+ > git config core.sparsecheckout # timeout=10
+ > git checkout -f 3d07bba84d8a66463421fa9f11a69f507d8a7ce0 # timeout=10
+Commit message: "Release Version 2.0 with green theme"
+ > git rev-list --no-walk d7d88e1f018989712e5da41ee996b8a206e87280 # timeout=10
+[Pipeline] sh
++ git rev-parse HEAD
+3d07bba84d8a66463421fa9f11a69f507d8a7ce0
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Verify Website)
+[Pipeline] sh
++ test -s index.html
++ grep -q data-site="assignment3" index.html
++ echo Verification passed
+Verification passed
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Deploy Website)
+[Pipeline] sh
++ mkdir -p /var/jenkins_home/website
++ cmp -s index.html /var/jenkins_home/website/index.html
++ TMP=/var/jenkins_home/website/.index.tmp.$$
++ cp index.html /var/jenkins_home/website/.index.tmp.$$
++ chmod 644 /var/jenkins_home/website/.index.tmp.$$
++ mv -f /var/jenkins_home/website/.index.tmp.$$ /var/jenkins_home/website/index.html
++ echo Deployed index.html to /var/jenkins_home/website
+Deployed index.html to /var/jenkins_home/website
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] }
+[Pipeline] // node
+[Pipeline] End of Pipeline
+Finished: SUCCESS

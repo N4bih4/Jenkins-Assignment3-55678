@@ -1,0 +1,20 @@
+$ curl -si http://localhost:9090
+HTTP/1.1 403 Forbidden
+Server: nginx/1.31.11
+Date: Wed, 30 Dec 2026 19:01:05 GMT
+Content-Type: text/html
+Content-Length: 154
+Connection: keep-alive
+
+<html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+<hr><center>nginx/1.31.11</center>
+</body>
+</html>
+
+$ docker exec jenkins ls -ld /var/jenkins_home /var/jenkins_home/website
+drwxr-xr-x 14 jenkins jenkins 4096 Dec 31 00:01 /var/jenkins_home
+drwxr-xr-x  2 jenkins jenkins 4096 Dec 31 00:00 /var/jenkins_home/website
+

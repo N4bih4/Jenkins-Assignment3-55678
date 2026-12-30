@@ -1,0 +1,14 @@
+$ docker inspect assignment3-nginx --format "{{json .HostConfig.Mounts}}"
+[{"Type":"volume","Source":"jenkins_home","Target":"/usr/share/nginx/html","ReadOnly":true,"VolumeOptions":{"Subpath":"website"}}]
+
+$ docker inspect assignment3-nginx --format "{{json .Mounts}}"
+[{"Type":"volume","Name":"jenkins_home","Source":"/var/lib/docker/volumes/jenkins_home/_data","Destination":"/usr/share/nginx/html","Driver":"local","Mode":"z","RW":false,"Propagation":""}]
+
+$ docker exec assignment3-nginx sh -c "touch /usr/share/nginx/html/test.txt; ls -la /usr/share/nginx/html"
+touch: /usr/share/nginx/html/test.txt: Read-only file system
+total 16
+drwxr-xr-x    2 root     root          4096 Dec 30 18:43 .
+drwxr-xr-x    3 root     root          4096 Dec  9 21:14 ..
+-rw-r--r--    1 root     root           497 Dec  2 18:21 50x.html
+-rw-r--r--    1 root     root           896 Dec  2 18:21 index.html
+

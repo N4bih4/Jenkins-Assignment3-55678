@@ -1,0 +1,147 @@
+{
+  "baseline": {
+    "number": 1,
+    "result": "SUCCESS",
+    "building": false,
+    "cause": "Started by user student",
+    "sha": "d7d88e1f018989712e5da41ee996b8a206e87280",
+    "started": "2026-12-31 00:01:41 PKT",
+    "duration_s": 8.3
+  },
+  "timed_v2": {
+    "number": 2,
+    "result": "SUCCESS",
+    "building": false,
+    "cause": "Started by timer",
+    "sha": "3d07bba84d8a66463421fa9f11a69f507d8a7ce0",
+    "started": "2026-12-31 00:03:00 PKT",
+    "duration_s": 2.6,
+    "committed": "2026-12-31 00:02:12 PKT",
+    "confirmed": "2026-12-31 00:03:04 PKT",
+    "delay_s": 53
+  },
+  "status": "complete",
+  "timer_after_fix": {
+    "number": 3,
+    "result": "SUCCESS",
+    "building": false,
+    "cause": "Started by timer",
+    "sha": "b8392860041d2944ee3314cf52436bbcc96b2dd1",
+    "started": "2026-12-31 00:15:00 PKT",
+    "duration_s": 2.3
+  },
+  "timer_unchanged": {
+    "number": 4,
+    "result": "SUCCESS",
+    "building": false,
+    "cause": "Started by timer",
+    "sha": "b8392860041d2944ee3314cf52436bbcc96b2dd1",
+    "started": "2026-12-31 00:17:00 PKT",
+    "duration_s": 2.3
+  },
+  "scm_v3": {
+    "number": 5,
+    "result": "SUCCESS",
+    "building": false,
+    "cause": "Started by an SCM change",
+    "sha": "20cbbf3620b92c0a1581b3761543a0da56e380ca",
+    "started": "2026-12-31 00:19:06 PKT",
+    "duration_s": 2.2,
+    "committed": "2026-12-31 00:18:05 PKT",
+    "confirmed": "2026-12-31 00:19:09 PKT",
+    "delay_s": 65
+  },
+  "poll_unchanged": {
+    "last_build_before": 5,
+    "last_build_after": 5,
+    "checked": "2026-12-31 00:21:09 PKT"
+  },
+  "invalid": {
+    "number": 6,
+    "result": "FAILURE",
+    "building": false,
+    "cause": "Started by an SCM change",
+    "sha": "219ba8d8dd6b8a77f9054359bafea91da76dd598",
+    "started": "2026-12-31 00:22:06 PKT",
+    "duration_s": 2.0,
+    "committed": "2026-12-31 00:21:18 PKT",
+    "site_after": "HTTP 200, Version 3.0"
+  },
+  "restored": {
+    "number": 7,
+    "result": "SUCCESS",
+    "building": false,
+    "cause": "Started by an SCM change",
+    "sha": "e19a16fb5178a0a5526061b9861719337e8331f6",
+    "started": "2026-12-31 00:23:06 PKT",
+    "duration_s": 2.3,
+    "committed": "2026-12-31 00:22:23 PKT",
+    "confirmed": "2026-12-31 00:23:09 PKT",
+    "delay_s": 46
+  },
+  "all_builds": [
+    {
+      "number": 7,
+      "result": "SUCCESS",
+      "building": false,
+      "cause": "Started by an SCM change",
+      "sha": "e19a16fb5178a0a5526061b9861719337e8331f6",
+      "started": "2026-12-31 00:23:06 PKT",
+      "duration_s": 2.3
+    },
+    {
+      "number": 6,
+      "result": "FAILURE",
+      "building": false,
+      "cause": "Started by an SCM change",
+      "sha": "219ba8d8dd6b8a77f9054359bafea91da76dd598",
+      "started": "2026-12-31 00:22:06 PKT",
+      "duration_s": 2.0
+    },
+    {
+      "number": 5,
+      "result": "SUCCESS",
+      "building": false,
+      "cause": "Started by an SCM change",
+      "sha": "20cbbf3620b92c0a1581b3761543a0da56e380ca",
+      "started": "2026-12-31 00:19:06 PKT",
+      "duration_s": 2.2
+    },
+    {
+      "number": 4,
+      "result": "SUCCESS",
+      "building": false,
+      "cause": "Started by timer",
+      "sha": "b8392860041d2944ee3314cf52436bbcc96b2dd1",
+      "started": "2026-12-31 00:17:00 PKT",
+      "duration_s": 2.3
+    },
+    {
+      "number": 3,
+      "result": "SUCCESS",
+      "building": false,
+      "cause": "Started by timer",
+      "sha": "b8392860041d2944ee3314cf52436bbcc96b2dd1",
+      "started": "2026-12-31 00:15:00 PKT",
+      "duration_s": 2.3
+    },
+    {
+      "number": 2,
+      "result": "SUCCESS",
+      "building": false,
+      "cause": "Started by timer",
+      "sha": "3d07bba84d8a66463421fa9f11a69f507d8a7ce0",
+      "started": "2026-12-31 00:03:00 PKT",
+      "duration_s": 2.6
+    },
+    {
+      "number": 1,
+      "result": "SUCCESS",
+      "building": false,
+      "cause": "Started by user student",
+      "sha": "d7d88e1f018989712e5da41ee996b8a206e87280",
+      "started": "2026-12-31 00:01:41 PKT",
+      "duration_s": 8.3
+    }
+  ]
+}

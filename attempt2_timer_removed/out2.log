@@ -1,0 +1,74 @@
+[2026-12-31 00:00:39 PKT] building Jenkins image
+_XSERVTransmkdir: Owner of /tmp/.X11-unix should be set to root
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Could not resolve keysym XF86CameraAccessEnable
+> Warning:          Could not resolve keysym XF86CameraAccessDisable
+> Warning:          Could not resolve keysym XF86CameraAccessToggle
+> Warning:          Could not resolve keysym XF86NextElement
+> Warning:          Could not resolve keysym XF86PreviousElement
+> Warning:          Could not resolve keysym XF86AutopilotEngageToggle
+> Warning:          Could not resolve keysym XF86MarkWaypoint
+> Warning:          Could not resolve keysym XF86Sos
+> Warning:          Could not resolve keysym XF86NavChart
+> Warning:          Could not resolve keysym XF86FishingChart
+> Warning:          Could not resolve keysym XF86SingleRangeRadar
+> Warning:          Could not resolve keysym XF86DualRangeRadar
+> Warning:          Could not resolve keysym XF86RadarOverlay
+> Warning:          Could not resolve keysym XF86TraditionalSonar
+> Warning:          Could not resolve keysym XF86ClearvuSonar
+> Warning:          Could not resolve keysym XF86SidevuSonar
+> Warning:          Could not resolve keysym XF86NavInfo
+Errors from xkbcomp are not fatal to the X server
+[2026-12-31 00:01:18 PKT] screenshot B4_jenkins_dashboard
+[2026-12-31 00:01:21 PKT] screenshot B4_nginx_before_first_deploy
+[2026-12-31 00:01:25 PKT] screenshot B2_plugins_git
+[2026-12-31 00:01:31 PKT] screenshot C1_job_configuration
+[2026-12-31 00:01:50 PKT] baseline {'number': 1, 'result': 'SUCCESS', 'building': False, 'cause': 'Started by user student', 'sha': 'd7d88e1f018989712e5da41ee996b8a206e87280', 'started': '2026-12-31 00:01:41 PKT', 'duration_s': 8.3}
+[2026-12-31 00:01:54 PKT] screenshot C5_console_baseline
+[2026-12-31 00:01:59 PKT] screenshot C5_job_stages
+[2026-12-31 00:02:02 PKT] screenshot C5_website_version1
+[2026-12-31 00:02:10 PKT] screenshot D1_timer_trigger
+[2026-12-31 00:02:12 PKT] pushed 3d07bba84d8a66463421fa9f11a69f507d8a7ce0 Release Version 2.0 with green theme
+[2026-12-31 00:03:04 PKT] V2 {'number': 2, 'result': 'SUCCESS', 'building': False, 'cause': 'Started by timer', 'sha': '3d07bba84d8a66463421fa9f11a69f507d8a7ce0', 'started': '2026-12-31 00:03:00 PKT', 'duration_s': 2.6, 'committed': '2026-12-31 00:02:12 PKT', 'confirmed': '2026-12-31 00:03:04 PKT', 'delay_s': 53}
+[2026-12-31 00:03:08 PKT] screenshot D1_timed_build_cause
+[2026-12-31 00:03:11 PKT] screenshot D1_website_version2
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Could not resolve keysym XF86CameraAccessEnable
+> Warning:          Could not resolve keysym XF86CameraAccessDisable
+> Warning:          Could not resolve keysym XF86CameraAccessToggle
+> Warning:          Could not resolve keysym XF86NextElement
+> Warning:          Could not resolve keysym XF86PreviousElement
+> Warning:          Could not resolve keysym XF86AutopilotEngageToggle
+> Warning:          Could not resolve keysym XF86MarkWaypoint
+> Warning:          Could not resolve keysym XF86Sos
+> Warning:          Could not resolve keysym XF86NavChart
+> Warning:          Could not resolve keysym XF86FishingChart
+> Warning:          Could not resolve keysym XF86SingleRangeRadar
+> Warning:          Could not resolve keysym XF86DualRangeRadar
+> Warning:          Could not resolve keysym XF86RadarOverlay
+> Warning:          Could not resolve keysym XF86TraditionalSonar
+> Warning:          Could not resolve keysym XF86ClearvuSonar
+> Warning:          Could not resolve keysym XF86SidevuSonar
+> Warning:          Could not resolve keysym XF86NavInfo
+Errors from xkbcomp are not fatal to the X server
+[2026-12-31 00:10:14 PKT] Traceback (most recent call last):
+  File "/tmp/lab/lab.py", line 238, in <module>
+    try: main()
+         ~~~~^^
+  File "/tmp/lab/lab.py", line 193, in main
+    n = b['number']; b = wait('unchanged timer build', lambda: find(n, 'timer', sha), 420)
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/lab/lab.py", line 48, in wait
+    raise TimeoutError(f'timed out waiting for {what}')
+TimeoutError: timed out waiting for unchanged timer build
+
+Traceback (most recent call last):
+  File "/tmp/lab/lab.py", line 238, in <module>
+    try: main()
+         ~~~~^^
+  File "/tmp/lab/lab.py", line 193, in main
+    n = b['number']; b = wait('unchanged timer build', lambda: find(n, 'timer', sha), 420)
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/lab/lab.py", line 48, in wait
+    raise TimeoutError(f'timed out waiting for {what}')
+TimeoutError: timed out waiting for unchanged timer build

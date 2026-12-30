@@ -1,0 +1,25 @@
+    JenkinsSkip to contentJenkinsAssignment3-Website-DeploymentGit Polling LogSearch                                    Manage Jenkins    student    
+      student
+            Status
+            Changes
+            Build Now
+            Delete Pipeline
+                                                Configure
+                                        Rename
+            Full Stage View
+            Pipeline Syntax
+            Git Polling Log
+            Builds
+                                        Loading builds...No buildsNewer buildsOlder buildsGit Polling LogStarted on Dec 31, 2026, 12:19:00 AM
+Using strategy: Default
+[poll] Last Built Revision: Revision b8392860041d2944ee3314cf52436bbcc96b2dd1 (refs/remotes/origin/main)
+The recommended git tool is: NONE
+No credentials specified
+ > git --version # timeout=10
+ > git --version # 'git version 2.47.3'
+ > git ls-remote -h -- https://github.com/N4bih4/Jenkins-Assignment3-55678.git # timeout=10
+Found 3 remote heads on https://github.com/N4bih4/Jenkins-Assignment3-55678.git
+[poll] Latest remote head revision on refs/heads/main is: 20cbbf3620b92c0a1581b3761543a0da56e380ca
+Done. Took 1 sec
+Changes found
+Jenkins 2.580.3

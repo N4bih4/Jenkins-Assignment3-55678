@@ -1,0 +1,11 @@
+$ git -C /tmp/lab/site_repo log --format="%H | %an | %ad | %s" --date=iso
+e19a16fb5178a0a5526061b9861719337e8331f6 | github-actions[bot] | 2026-12-30 19:22:21 +0000 | Revert "Task E1: deliberately empty index.html to test the verification gate"
+219ba8d8dd6b8a77f9054359bafea91da76dd598 | github-actions[bot] | 2026-12-30 19:21:17 +0000 | Task E1: deliberately empty index.html to test the verification gate
+20cbbf3620b92c0a1581b3761543a0da56e380ca | github-actions[bot] | 2026-12-30 19:18:03 +0000 | Release Version 3.0 with purple theme
+b8392860041d2944ee3314cf52436bbcc96b2dd1 | github-actions[bot] | 2026-12-30 19:13:07 +0000 | Fix pipeline removing its own build triggers
+3d07bba84d8a66463421fa9f11a69f507d8a7ce0 | github-actions[bot] | 2026-12-30 19:02:10 +0000 | Release Version 2.0 with green theme
+d7d88e1f018989712e5da41ee996b8a206e87280 | Nabiha Zainab | 2026-12-30 17:44:31 +0000 | Document prerequisites, deployment method and local URL in README
+34ec572d047888b2de76f83f18d911c36084ecde | Nabiha Zainab | 2026-12-30 17:43:22 +0000 | Add scripted Jenkins pipeline with verify and deploy stages
+2772585f9e0d4918f3ea8f4336597ad36a312cc9 | Nabiha Zainab | 2026-12-30 17:40:55 +0000 | Add single-page website with release label Version 1.0
+b10f5838b55953f33c0cc63646f9f370ab7d0b82 | Nabiha Zainab | 2026-12-30 22:32:48 +0500 | Initial commit
+
